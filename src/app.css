@@ -1,0 +1,46 @@
+/* src/app.css */
+:root {
+  --brand-primary: #922B3E;
+  --brand-primary-hover: #7a2434;
+  --brand-light: #fdf2f4;
+  --brand-text: #2d0a11;
+  --radius-bubbly: 24px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #fafafa;
+  color: var(--brand-text);
+  font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+  margin: 0;
+  padding-bottom: 80px; /* Space for fixed footer */
+}
+
+/* Bubbly Card Effect */
+.card-bubbly {
+  border: none;
+  border-radius: var(--radius-bubbly);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  background: white;
+  box-shadow: 0 10px 30px rgba(146, 43, 62, 0.08);
+}
+
+.card-bubbly:hover {
+  transform: translateY(-8px) scale(1.01);
+  box-shadow: 0 15px 40px rgba(146, 43, 62, 0.15);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--brand-primary);
+  border-radius: 10px;
+}
